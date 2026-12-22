@@ -31,6 +31,9 @@
 					</a>
 				</div>
 			</div>
+			<a href="/resume-4.pdf" download="Harir-Mahmoud-Resume.pdf" class="download-resume-btn">
+				Download Resume
+			</a>
 		</div>
 	</div>
 </section>
@@ -114,6 +117,26 @@
 		}
 	}
 
+	.download-resume-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		align-self: flex-start;
+		padding: var(--spacing-m) var(--spacing-xl);
+		background-color: var(--color-primary);
+		color: var(--color-text-on-primary);
+		border-radius: var(--border-radius-s);
+		text-decoration: none;
+		font-size: var(--font-size-b1);
+		font-weight: bold;
+		transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+
+		&:hover {
+			background-color: var(--color-secondary);
+			transform: scale(1.01);
+		}
+	}
+
 	@media screen and (max-width: 768px) {
 		section {
 			display: flex;
@@ -135,6 +158,11 @@
 
 		.contact-details {
 			grid-template-columns: 1fr;
+		}
+
+		.download-resume-btn {
+			align-self: center;
+			width: 100%;
 		}
 	}
 </style>

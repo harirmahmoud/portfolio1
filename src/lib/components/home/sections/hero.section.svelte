@@ -18,8 +18,8 @@
 		</p>
 		<div class="cta-actions">
 			<button onclick={handleCtaClick} class="cta-button"><p>GET IN TOUCH</p></button>
-			<a href="/resume-4.pdf" target="_blank" rel="noopener noreferrer" class="resume-link">
-				VIEW RESUME
+			<a href="/resume-4.pdf" download="Harir-Mahmoud-Resume.pdf" class="resume-link">
+				DOWNLOAD RESUME
 			</a>
 		</div>
 	</div>
