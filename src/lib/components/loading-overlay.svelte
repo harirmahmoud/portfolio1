@@ -1,0 +1,24 @@
+<script>
+	import LoadingIndicator from './loading-indicator.svelte';
+</script>
+
+<div class="loading-overlay">
+	<LoadingIndicator />
+</div>
+
+<style lang="scss">
+	@use '../../sass/main';
+	.loading-overlay {
+		position: fixed;
+		overflow: hidden;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background-color: var(--color-bg-dark);
+		z-index: 400;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+	}
+</style>

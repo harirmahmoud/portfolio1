@@ -1,0 +1,29 @@
+<script lang="ts">
+	import '../app.scss';
+	import Socials from '$lib/components/socials.svelte';
+	import NavBar from '../lib/components/nav-bar.svelte';
+	import LoadingOverlay from '$lib/components/loading-overlay.svelte';
+	import { onMount } from 'svelte';
+	interface Props {
+		children?: import('svelte').Snippet;
+	}
+
+	let { children }: Props = $props();
+	let showBackToTop: boolean = $state(false);
+	let isLoading = $state(true);
+
+	onMount(() => {
+		isLoading = false;
+	});
+</script>
+
+{#if isLoading}
+	<LoadingOverlay />
+{/if}
+<NavBar
+	on:exit-viewport={() => (showBackToTop = true)}
+	on:enter-viewport={() => (showBackToTop = false)}
+/>
+<Socials {showBackToTop} />
+
+{@render children?.()}
